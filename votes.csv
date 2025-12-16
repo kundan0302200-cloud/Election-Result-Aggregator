@@ -1,4 +1,5 @@
 booth,constituency,party,votes,registered
-B1,North,ABC,120,200
-B1,North,XYZ,80,200
-B2,North,ABC,150,250
+B1,BangaloreSouth,BJP,350,700
+B1,BangaloreSouth,INC,350,700
+B2,BangaloreSouth,BJP,100,650
+B2,BangaloreSouth,INC,100,650

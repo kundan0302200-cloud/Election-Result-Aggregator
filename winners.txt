@@ -1,1 +1,3 @@
-North: ABC (margin 190)North: ABC (margin 190)
+Constituency    Winner          Margin    
+---------------------------------------------------
+BangaloreSouth  BJP             0         

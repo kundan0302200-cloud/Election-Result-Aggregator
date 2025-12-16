@@ -1,14 +1,51 @@
 INFO Loading CSV: D:\Java class notes\ElectionResultAggregator\votes.csv
 INFO MissingFieldsRule passed
-INFO RegisteredVsVotesRule passed
-INFO Loaded rows: 3
+INFO Loaded rows: 4
 INFO Aggregating
 INFO Aggregation complete for 1 constituencies
 INFO Winners exported -> winners.txt
-INFO Loading CSV: D:\Java class notes\ElectionResultAggregator\votes.csv
+INFO Loading CSV: C:\Users\Prashant Pal\eclipse-workspace\ElectionResultAggregator\votes.csv
+INFO MissingFieldsRule passed
+INFO Loaded rows: 4
+INFO Aggregating
+INFO Aggregation complete for 1 constituencies
+INFO Winners exported -> winners.txt
+INFO Loading CSV: C:\Users\Prashant Pal\eclipse-workspace\ElectionResultAggregator\votes.csv
+INFO MissingFieldsRule passed
+INFO Loaded rows: 4
+INFO Aggregating
+INFO Aggregation complete for 1 constituencies
+INFO Winners exported -> winners.txt
+INFO Loading CSV: C:\Users\Prashant Pal\eclipse-workspace\ElectionResultAggregator\votes.csv
+INFO MissingFieldsRule passed
+INFO Loaded rows: 4
+INFO Aggregating
+INFO Aggregation complete for 1 constituencies
+INFO Winners exported -> winners.txt
+INFO Loading CSV: C:\Users\Prashant Pal\eclipse-workspace\ElectionResultAggregator\votes.csv
+INFO MissingFieldsRule passed
+INFO Loaded rows: 4
+INFO Aggregating
+INFO Aggregation complete for 1 constituencies
+INFO Winners exported -> winners.txt
+INFO Loading CSV: C:\Users\Prashant Pal\eclipse-workspace\ElectionResultAggregator\votes.csv
 INFO MissingFieldsRule passed
 INFO RegisteredVsVotesRule passed
-INFO Loaded rows: 3
+INFO Loaded rows: 4
+INFO Aggregating
+INFO Aggregation complete for 1 constituencies
+INFO Winners exported -> winners.txt
+INFO Loading CSV: C:\Users\Prashant Pal\eclipse-workspace\ElectionResultAggregator\votes.csv
+INFO MissingFieldsRule passed
+INFO RegisteredVsVotesRule passed
+INFO Loaded rows: 4
+INFO Aggregating
+INFO Aggregation complete for 1 constituencies
+INFO Winners exported -> winners.txt
+INFO Loading CSV: C:\Users\Prashant Pal\eclipse-workspace\ElectionResultAggregator\votes.csv
+INFO MissingFieldsRule passed
+INFO RegisteredVsVotesRule passed
+INFO Loaded rows: 4
 INFO Aggregating
 INFO Aggregation complete for 1 constituencies
 INFO Winners exported -> winners.txt
